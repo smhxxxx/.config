@@ -1,11 +1,17 @@
 {
-  "displayPicture": "~/git-repos/personal/이미지/바탕화면/afx8.jpg",
+  "displayPicture": "~/git-repos/personal/\uc774\ubbf8\uc9c0/\ubc14\ud0d5\ud654\uba74/afx8.jpg",
   "clockFormat": "hh:mm",
   "pillTopMargin": 2,
   "pillBottomMargin": 22,
   "textFontFamily": "Monocraft",
   "nerdFontFamily": "JetBrainsMono Nerd Font Propo",
-  "timerPresets": [1, 5, 10, 15, 30],
+  "timerPresets": [
+    1,
+    5,
+    10,
+    15,
+    30
+  ],
   "mediaPopupDuration": 2000,
   "maxWorkspaces": 5,
   "notificationDisplayTime": 1000,
@@ -19,6 +25,10 @@
   "avoidDuplicateNotifications": true,
   "defaultTerminal": "kitty",
   "pillScale": 1.0,
-  "wallpapersDir": "~/git-repos/personal/이미지/바탕화면",
-  "wsCloseOnWallpaperSet": true
+  "dpiScale": 1.0,
+  "wallpapersDir": "~/git-repos/personal/\uc774\ubbf8\uc9c0/\ubc14\ud0d5\ud654\uba74",
+  "wsCloseOnWallpaperSet": true,
+  "wsAnimation": true,
+  "deleteCliphistImgCache": true,
+  "country": "IN"
 }
