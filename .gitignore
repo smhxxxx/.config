@@ -20,10 +20,6 @@
 !nwg-dock-hyprland/
 !nwg-dock-hyprland/*
 
-# chillpill-shell
-!chillpill-shell/
-!chillpill-shell/*
-
 # fcitx5
 !fcitx5/
 !fcitx5/config
@@ -54,6 +50,10 @@ nushell/history.txt
 !bincur/*
 !bincur-Windows/
 !bincur-Windows/*
+
+# Zed
+!zed/
+!zed/*
 
 # 기타
 !README.md
