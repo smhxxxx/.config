@@ -14,7 +14,7 @@
 
 [Hotkey/TriggerKeys]
 0=Hangul
-1=Shift+Hangul
+1=Alt+Hangul
 
 # [Hotkey/ActivateKeys]
 # 0=Hangul_Hanja
